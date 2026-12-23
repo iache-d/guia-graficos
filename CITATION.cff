@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usas esta guía, por favor cítala así."
+title: "Indicaciones generales para buenos gráficos"
+version: "1.0"
+date-released: "2026-10-26"
+authors:
+  - family-names: "Díaz"
+    given-names: "Ignacio"
+    affiliation: "Universidad Técnica Federico Santa María"
+repository-code: "https://github.com/iache-d/guia-graficos"
+url: "https://github.com/iache-d/guia-graficos"
+license: CC-BY-4.0
+keywords:
+  - matplotlib
+  - data visualization
+  - scientific figures
+  - python
+preferred-citation:
+  type: generic
+  title: "Indicaciones generales para buenos gráficos"
+  version: "1.0"
+  year: 2026
+  authors:
+    - family-names: "Díaz"
+      given-names: "Ignacio"
+  url: "https://github.com/iache-d/guia-graficos"
